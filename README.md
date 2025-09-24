@@ -84,7 +84,7 @@ The script `ultradns_vault_status.py` will:
 
 1. Fetch your credentials from Vault (`secret/ultradns`).
 2. Authenticate against UltraDNS `/authorization/token`.
-3. Call the `/v3/status` endpoint with the returned bearer token.
+3. Call the `/status` endpoint with the returned bearer token.
 
 Set environment variables:
 
